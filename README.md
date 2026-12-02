@@ -4,16 +4,27 @@
 [![test badge](https://github.com/GoogleCloudPlatform/gcpdiag/actions/workflows/test.yml/badge.svg?branch=main&event=push)](https://github.com/GoogleCloudPlatform/gcpdiag/actions/workflows/test.yml?query=branch%3Amain+event%3Apush)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/GoogleCloudPlatform/gcpdiag/badge)](https://scorecard.dev/viewer/?uri=github.com/GoogleCloudPlatform/gcpdiag)
 
+> [!IMPORTANT]
+> **gcpdiag is in maintenance mode.** We no longer accept new GCP products,
+> lint rules, runbooks, or feature enhancements. Only critical bug fixes and
+> security patches are reviewed.
+>
+> Google Cloud customers with Premium Support can run automated diagnostics
+> with
+> [Gemini Cloud Assist Investigations](https://cloud.google.com/gemini/docs/cloud-assist/investigations)
+> in the Google Cloud console.
 
 **gcpdiag** is a command-line diagnostics tool for GCP customers. It finds and
 helps to fix common issues in Google Cloud Platform projects. It is used to test
 projects against a wide range of best practices and frequent mistakes, based on
 the troubleshooting experience of the Google Cloud Support team.
 
-gcpdiag is open-source and contributions are welcome! Note that this is not an
-officially supported Google product, but a community effort. The Google Cloud
-Support team maintains this code and we do our best to avoid causing any
-problems in your projects, but we give no guarantees to that end.
+gcpdiag is open-source and is in maintenance mode: we only accept contributions
+that fix critical bugs or security vulnerabilities (see
+[CONTRIBUTING.md](CONTRIBUTING.md)). Note that this is not an officially
+supported Google product, but a community effort. The Google Cloud Support team
+maintains this code and we do our best to avoid causing any problems in your
+projects, but we give no guarantees to that end.
 
 <img src="docs/gcpdiag-demo-2021-10-01.gif" alt="gcpdiag demo" width="800"/>
 
@@ -230,11 +241,14 @@ description is a statement about the **good state** that is being verified to be
 true (i.e. we don't test for errors, we test for compliance, i.e. an problem not
 to be present).
 
-## Adding Support for New GCP Products
+## Adding Support for New GCP Products (Closed)
 
-When adding lint rules or runbooks for a new GCP product that gcpdiag doesn't
-currently support, you need to update the following files to register the new
-product modules:
+> [!NOTE]
+> gcpdiag is in maintenance mode and is closed to new GCP product onboarding.
+> Pull requests that add new products, lint rules, or runbooks will not be
+> accepted. The information below is kept for reference only.
+
+Product modules are registered in the following files:
 
 [gcpdiag/product_list.py](https://github.com/GoogleCloudPlatform/gcpdiag/blob/main/gcpdiag/product_list.py):
 Add the new product identifier to the central list used by gcpdiag. Update the

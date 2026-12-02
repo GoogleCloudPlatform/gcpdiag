@@ -1,7 +1,9 @@
 # How to Contribute
 
-We'd love to accept your patches and contributions to this project. There are
-just a few small guidelines you need to follow.
+gcpdiag is in maintenance mode. We only accept pull requests that fix critical
+bugs or security vulnerabilities. We no longer accept contributions that add new
+features, GCP products, lint rules, or runbooks, and such pull requests will not
+be merged.
 
 ## Contributor License Agreement
 
@@ -22,6 +24,10 @@ All submissions, including submissions by project members, require review. We
 use GitHub pull requests for this purpose. Consult
 [GitHub Help](https://help.github.com/articles/about-pull-requests/) for more
 information on using pull requests.
+
+Because the project is in maintenance mode, we only review pull requests that
+fix critical bugs or security vulnerabilities. Please describe the impact of the
+issue and, where possible, how to reproduce it.
 
 ## Community Guidelines
 
