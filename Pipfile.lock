@@ -484,12 +484,12 @@
         },
         "dnspython": {
             "hashes": [
-                "sha256:9a4aedb833c3c1b49214d04d44d3032ab7a9135f7c1d29a549b4ff78fd82fda9",
-                "sha256:b44dc6b18f07a8b1c56676a19fbfdb5209415b046a9cece286baafa87ff3f7f1"
+                "sha256:8d4d39a513e649d634004ce4d39ade2352efcea472a0247535a5c2d18a9d7ba9",
+                "sha256:af15f7d385a6ae2fb35a796fde2138004c8c42c7389090e2addc83e3b3340fd8"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.10'",
-            "version": "==2.9.0"
+            "markers": "python_version >= '3.11'",
+            "version": "==2.9.2"
         },
         "frozenlist": {
             "hashes": [
@@ -1150,11 +1150,11 @@
         },
         "pyasn1": {
             "hashes": [
-                "sha256:9c447d8431c947fe4c8febc4ed9e760bc29011a5b01e5c74b67025bd9fb8ce81",
-                "sha256:deda9277cfd454080ec40b207fb6df82206a3a2688735233cdcd8d3d565f088b"
+                "sha256:4017b0fce125096b8573b39c989fdb1a4b19cf761e683398184550fea0e66587",
+                "sha256:6b11616a6bcf3a40e635f082bb232fa57b5e0dd7f517bd7ddd69ec3794508a47"
             ],
             "markers": "python_version >= '3.8'",
-            "version": "==0.6.4"
+            "version": "==0.6.5"
         },
         "pyasn1-modules": {
             "hashes": [
@@ -1311,11 +1311,11 @@
         },
         "soupsieve": {
             "hashes": [
-                "sha256:4f4477399246b7a0c720a88ca2454b11cd6bb9ae4c9d170140786e916776c14c",
-                "sha256:c33e6605bbc71dd628b00c632d58ae607c22bade247e52553928f83bbb75b4ba"
+                "sha256:03bbb16915c1e13a4746fdc84a97e5999888aae3208516604d7bfc786aba0aef",
+                "sha256:9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f"
             ],
-            "markers": "python_version >= '3.10'",
-            "version": "==2.9.1"
+            "markers": "python_full_version >= '3.11.5'",
+            "version": "==4.1.4"
         },
         "typing-extensions": {
             "hashes": [
@@ -1577,11 +1577,11 @@
         },
         "bracex": {
             "hashes": [
-                "sha256:4e38e32392e4a4780fe15d644bfc7c8514057cfc3861e060b11814ce829c25e4",
-                "sha256:6523ad83aeb5098a4ee597cff0f964442ff74e460bd3fafaffab6a013ff2288c"
+                "sha256:82e9e738b63fca213c33211d30b0b1ca330896a1091736e78da2c1bcda93ab30",
+                "sha256:c1e67eb59f81445dee15b2c588b7c81352b697cfbd6c4931a2943ea6b71eb5ea"
             ],
-            "markers": "python_version >= '3.10'",
-            "version": "==3.0.1"
+            "markers": "python_version >= '3.11'",
+            "version": "==3.2.4"
         },
         "bump-my-version": {
             "hashes": [
@@ -1834,11 +1834,11 @@
         },
         "filelock": {
             "hashes": [
-                "sha256:301241438c57936ef93f4243a94f2559022268bfcf9b375a9a72eb0f8db8358e",
-                "sha256:c6d8663535e1650ee430507b4ffbac7b464dd64b7647ea0112a9f406499d163d"
+                "sha256:ad75cb203ffab4d77b81f1f11fa50bde1000738861b75e86aa28e101c2616e97",
+                "sha256:d56f9fd017c8ca443c70e44615f6c7f02d7396d302520ea9f8af01ce646fc28b"
             ],
-            "markers": "python_version >= '3.10'",
-            "version": "==4.2.4"
+            "markers": "python_version >= '3.11'",
+            "version": "==4.4.1"
         },
         "h11": {
             "hashes": [
@@ -2724,11 +2724,11 @@
         },
         "wcmatch": {
             "hashes": [
-                "sha256:3a5977ace27e075eef67eb03d539563f1a19018b62881949a42932cf66926934",
-                "sha256:55d95c2447789712774b198ceec72939e88b5618f1f8f0a9b605bf7740b63b96"
+                "sha256:361b2da2edc9bc70dc0ca2ac4b7c5b7d2739f922b6e340e711a53dfdd3f89822",
+                "sha256:ca57423a80aed39b7fb7f8b5def379df1eeab7b7a9c413e34f5a45c8a119e70c"
             ],
-            "markers": "python_version >= '3.10'",
-            "version": "==11.0"
+            "markers": "python_version >= '3.11'",
+            "version": "==13.0"
         },
         "wcwidth": {
             "hashes": [
